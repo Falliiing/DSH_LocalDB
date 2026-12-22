@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "title": "DSH LocalDB",
+    "description": "Local knowledge bases, datasets, hybrid retrieval, table Q&A and direct takeover from database MCP servers; keeps working offline after the source disconnects."
+  },
+  "sidebar": {
+    "database": "Database",
+    "mcp": "MCP"
+  },
+  "status": {
+    "ready": "Ready",
+    "indexing": "Indexing",
+    "failed": "Failed"
+  }
+}

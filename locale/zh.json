@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "title": "DSH 本地数据库",
+    "description": "本地知识库、数据集、混合检索、表格问数，以及从数据库 MCP 直接接手导入；源端断开后仍可离线使用。"
+  },
+  "sidebar": {
+    "database": "数据库",
+    "mcp": "MCP"
+  },
+  "status": {
+    "ready": "已就绪",
+    "indexing": "索引中",
+    "failed": "失败"
+  }
+}

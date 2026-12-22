@@ -1,0 +1,60 @@
+{
+  "name": "@dsh-external/localdb",
+  "version": "1.2.2",
+  "description": "DSH 本地数据库插件：本地知识库、数据集、混合检索、表格查询，以及从数据库 MCP 直接接手导入；断源后仍可离线使用。",
+  "type": "module",
+  "main": "./host/index.js",
+  "exports": {
+    ".": "./host/index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "host/",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/",
+    "icon.svg",
+    "README.md",
+    "COMPATIBILITY.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "dsh": ">=0.1.0",
+    "node": ">=22.5.0"
+  },
+  "os": [
+    "win32",
+    "linux",
+    "darwin"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "local-database",
+    "knowledge-base",
+    "rag",
+    "mcp",
+    "sqlite"
+  ],
+  "license": "MIT"
+}

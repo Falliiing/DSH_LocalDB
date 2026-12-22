@@ -1,0 +1,7 @@
+- insert:
+    - id: localdb
+      name: "@dsh-external/localdb"
+      config:
+        enabled: true
+        autoSync: true
+        syncIntervalSeconds: 900
